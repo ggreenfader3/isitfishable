@@ -318,5 +318,13 @@
     "site": "06019500",
     "region": "Southwest Montana",
     "guideTown": "sheridan"
+  },
+  {
+    "slug": "missouri-river-cascade",
+    "river": "Missouri River",
+    "stretch": "at Cascade",
+    "site": "06074000",
+    "region": "Central Montana",
+    "guideTown": "craig"
   }
 ]
