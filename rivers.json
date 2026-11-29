@@ -326,5 +326,13 @@
     "site": "06074000",
     "region": "Central Montana",
     "guideTown": "craig"
+  },
+  {
+    "slug": "little-prickly-pear-creek",
+    "river": "Little Prickly Pear Creek",
+    "stretch": "at Wolf Creek",
+    "site": "06071300",
+    "region": "Central Montana",
+    "guideTown": "craig"
   }
 ]
