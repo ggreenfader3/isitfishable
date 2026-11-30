@@ -334,5 +334,13 @@
     "site": "06071300",
     "region": "Central Montana",
     "guideTown": "craig"
+  },
+  {
+    "slug": "prickly-pear-creek",
+    "river": "Prickly Pear Creek",
+    "stretch": "near Clancy",
+    "site": "06061500",
+    "region": "Central Montana",
+    "guideTown": "helena"
   }
 ]
