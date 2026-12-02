@@ -342,5 +342,13 @@
     "site": "06061500",
     "region": "Central Montana",
     "guideTown": "helena"
+  },
+  {
+    "slug": "hyalite-creek",
+    "river": "Hyalite Creek",
+    "stretch": "near Bozeman",
+    "site": "06050000",
+    "region": "Madison and Gallatin",
+    "guideTown": "bozeman"
   }
 ]
