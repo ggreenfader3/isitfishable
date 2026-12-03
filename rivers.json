@@ -350,5 +350,13 @@
     "site": "06050000",
     "region": "Madison and Gallatin",
     "guideTown": "bozeman"
+  },
+  {
+    "slug": "missouri-river-toston",
+    "river": "Missouri River",
+    "stretch": "at Toston",
+    "site": "06054500",
+    "region": "Central Montana",
+    "guideTown": "helena"
   }
 ]
