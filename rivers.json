@@ -358,5 +358,13 @@
     "site": "06054500",
     "region": "Central Montana",
     "guideTown": "helena"
+  },
+  {
+    "slug": "whitefish-river",
+    "river": "Whitefish River",
+    "stretch": "near Kalispell",
+    "site": "12366000",
+    "region": "Northwest Montana",
+    "guideTown": "kalispell"
   }
 ]
