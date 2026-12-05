@@ -366,5 +366,13 @@
     "site": "12366000",
     "region": "Northwest Montana",
     "guideTown": "kalispell"
+  },
+  {
+    "slug": "madison-river-west-yellowstone",
+    "river": "Madison River",
+    "stretch": "near West Yellowstone",
+    "site": "06037500",
+    "region": "Madison and Gallatin",
+    "guideTown": null
   }
 ]
