@@ -374,5 +374,13 @@
     "site": "06037500",
     "region": "Madison and Gallatin",
     "guideTown": null
+  },
+  {
+    "slug": "gardner-river",
+    "river": "Gardner River",
+    "stretch": "near Mammoth, Yellowstone",
+    "site": "06191000",
+    "region": "Yellowstone and Beartooths",
+    "guideTown": null
   }
 ]
