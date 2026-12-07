@@ -382,5 +382,13 @@
     "site": "06191000",
     "region": "Yellowstone and Beartooths",
     "guideTown": null
+  },
+  {
+    "slug": "soda-butte-creek",
+    "river": "Soda Butte Creek",
+    "stretch": "at Silver Gate",
+    "site": "06187915",
+    "region": "Yellowstone and Beartooths",
+    "guideTown": null
   }
 ]
