@@ -390,5 +390,13 @@
     "site": "06187915",
     "region": "Yellowstone and Beartooths",
     "guideTown": null
+  },
+  {
+    "slug": "yellowstone-river-billings",
+    "river": "Yellowstone River",
+    "stretch": "at Billings",
+    "site": "06214500",
+    "region": "Yellowstone and Beartooths",
+    "guideTown": null
   }
 ]

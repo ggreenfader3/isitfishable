@@ -1,13 +1,5 @@
 [
   {
-    "slug": "yellowstone-river-billings",
-    "river": "Yellowstone River",
-    "stretch": "at Billings",
-    "site": "06214500",
-    "region": "Yellowstone and Beartooths",
-    "guideTown": null
-  },
-  {
     "slug": "clarks-fork-yellowstone-river",
     "river": "Clarks Fork Yellowstone River",
     "stretch": "near Belfry",
