@@ -398,5 +398,13 @@
     "site": "06214500",
     "region": "Yellowstone and Beartooths",
     "guideTown": null
+  },
+  {
+    "slug": "clarks-fork-yellowstone-river",
+    "river": "Clarks Fork Yellowstone River",
+    "stretch": "near Belfry",
+    "site": "06207500",
+    "region": "Yellowstone and Beartooths",
+    "guideTown": null
   }
 ]
