@@ -406,5 +406,13 @@
     "site": "06207500",
     "region": "Yellowstone and Beartooths",
     "guideTown": null
+  },
+  {
+    "slug": "rock-creek-red-lodge",
+    "river": "Rock Creek",
+    "stretch": "near Red Lodge",
+    "site": "06209500",
+    "region": "Yellowstone and Beartooths",
+    "guideTown": null
   }
 ]
