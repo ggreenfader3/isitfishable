@@ -414,5 +414,13 @@
     "site": "06209500",
     "region": "Yellowstone and Beartooths",
     "guideTown": null
+  },
+  {
+    "slug": "lower-bighorn-river",
+    "river": "Bighorn River",
+    "stretch": "at Two Leggins Bridge, near Hardin",
+    "site": "06288400",
+    "region": "Central Montana",
+    "guideTown": null
   }
 ]
