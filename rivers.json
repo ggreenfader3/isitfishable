@@ -422,5 +422,13 @@
     "site": "06288400",
     "region": "Central Montana",
     "guideTown": null
+  },
+  {
+    "slug": "blackfoot-river-helmville",
+    "river": "Blackfoot River",
+    "stretch": "above Nevada Creek, near Helmville",
+    "site": "12335100",
+    "region": "Missoula and Bitterroot",
+    "guideTown": null
   }
 ]
