@@ -430,5 +430,13 @@
     "site": "12335100",
     "region": "Missoula and Bitterroot",
     "guideTown": null
+  },
+  {
+    "slug": "north-fork-blackfoot-river",
+    "river": "North Fork Blackfoot River",
+    "stretch": "near Ovando",
+    "site": "12338300",
+    "region": "Missoula and Bitterroot",
+    "guideTown": null
   }
 ]
