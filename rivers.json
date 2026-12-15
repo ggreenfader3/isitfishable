@@ -438,5 +438,13 @@
     "site": "12338300",
     "region": "Missoula and Bitterroot",
     "guideTown": null
+  },
+  {
+    "slug": "little-blackfoot-river",
+    "river": "Little Blackfoot River",
+    "stretch": "near Garrison",
+    "site": "12324590",
+    "region": "Missoula and Bitterroot",
+    "guideTown": null
   }
 ]
