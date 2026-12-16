@@ -454,5 +454,13 @@
     "site": "12331800",
     "region": "Missoula and Bitterroot",
     "guideTown": null
+  },
+  {
+    "slug": "middle-fork-rock-creek",
+    "river": "Middle Fork Rock Creek",
+    "stretch": "near Philipsburg",
+    "site": "12332000",
+    "region": "Missoula and Bitterroot",
+    "guideTown": null
   }
 ]
