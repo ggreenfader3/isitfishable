@@ -462,5 +462,13 @@
     "site": "12332000",
     "region": "Missoula and Bitterroot",
     "guideTown": null
+  },
+  {
+    "slug": "yaak-river",
+    "river": "Yaak River",
+    "stretch": "near Troy",
+    "site": "12304500",
+    "region": "Northwest Montana",
+    "guideTown": null
   }
 ]
