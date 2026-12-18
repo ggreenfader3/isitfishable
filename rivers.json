@@ -470,5 +470,13 @@
     "site": "12304500",
     "region": "Northwest Montana",
     "guideTown": null
+  },
+  {
+    "slug": "tobacco-river",
+    "river": "Tobacco River",
+    "stretch": "at Eureka",
+    "site": "12301250",
+    "region": "Northwest Montana",
+    "guideTown": null
   }
 ]
