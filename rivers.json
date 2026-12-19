@@ -478,5 +478,13 @@
     "site": "12301250",
     "region": "Northwest Montana",
     "guideTown": null
+  },
+  {
+    "slug": "fisher-river",
+    "river": "Fisher River",
+    "stretch": "near Libby",
+    "site": "12302055",
+    "region": "Northwest Montana",
+    "guideTown": null
   }
 ]
