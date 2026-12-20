@@ -486,5 +486,13 @@
     "site": "12302055",
     "region": "Northwest Montana",
     "guideTown": null
+  },
+  {
+    "slug": "st-regis-river",
+    "river": "St. Regis River",
+    "stretch": "near St. Regis",
+    "site": "12354000",
+    "region": "Missoula and Bitterroot",
+    "guideTown": null
   }
 ]

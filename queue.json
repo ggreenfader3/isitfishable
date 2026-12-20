@@ -1,13 +1,5 @@
 [
   {
-    "slug": "st-regis-river",
-    "river": "St. Regis River",
-    "stretch": "near St. Regis",
-    "site": "12354000",
-    "region": "Missoula and Bitterroot",
-    "guideTown": null
-  },
-  {
     "slug": "thompson-river",
     "river": "Thompson River",
     "stretch": "near Thompson Falls",
