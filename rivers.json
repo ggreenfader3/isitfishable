@@ -494,5 +494,13 @@
     "site": "12354000",
     "region": "Missoula and Bitterroot",
     "guideTown": null
+  },
+  {
+    "slug": "thompson-river",
+    "river": "Thompson River",
+    "stretch": "near Thompson Falls",
+    "site": "12389500",
+    "region": "Northwest Montana",
+    "guideTown": null
   }
 ]

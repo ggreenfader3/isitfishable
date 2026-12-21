@@ -1,13 +1,5 @@
 [
   {
-    "slug": "thompson-river",
-    "river": "Thompson River",
-    "stretch": "near Thompson Falls",
-    "site": "12389500",
-    "region": "Northwest Montana",
-    "guideTown": null
-  },
-  {
     "slug": "sun-river",
     "river": "Sun River",
     "stretch": "at Simms",
