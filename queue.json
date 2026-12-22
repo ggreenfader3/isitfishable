@@ -1,13 +1,5 @@
 [
   {
-    "slug": "sun-river",
-    "river": "Sun River",
-    "stretch": "at Simms",
-    "site": "06085800",
-    "region": "Central Montana",
-    "guideTown": null
-  },
-  {
     "slug": "north-fork-sun-river",
     "river": "North Fork Sun River",
     "stretch": "near Augusta",

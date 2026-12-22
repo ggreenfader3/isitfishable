@@ -502,5 +502,13 @@
     "site": "12389500",
     "region": "Northwest Montana",
     "guideTown": null
+  },
+  {
+    "slug": "sun-river",
+    "river": "Sun River",
+    "stretch": "at Simms",
+    "site": "06085800",
+    "region": "Central Montana",
+    "guideTown": null
   }
 ]
