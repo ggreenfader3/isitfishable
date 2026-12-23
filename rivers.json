@@ -510,5 +510,13 @@
     "site": "06085800",
     "region": "Central Montana",
     "guideTown": null
+  },
+  {
+    "slug": "north-fork-sun-river",
+    "river": "North Fork Sun River",
+    "stretch": "near Augusta",
+    "site": "06078500",
+    "region": "Central Montana",
+    "guideTown": null
   }
 ]
