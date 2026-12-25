@@ -526,5 +526,13 @@
     "site": "06090500",
     "region": "Central Montana",
     "guideTown": null
+  },
+  {
+    "slug": "boulder-river-boulder",
+    "river": "Boulder River",
+    "stretch": "near Boulder",
+    "site": "06033000",
+    "region": "Southwest Montana",
+    "guideTown": null
   }
 ]
