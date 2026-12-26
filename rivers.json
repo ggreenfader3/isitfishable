@@ -534,5 +534,13 @@
     "site": "06033000",
     "region": "Southwest Montana",
     "guideTown": null
+  },
+  {
+    "slug": "musselshell-river",
+    "river": "Musselshell River",
+    "stretch": "at Harlowton",
+    "site": "06120500",
+    "region": "Central Montana",
+    "guideTown": null
   }
 ]
