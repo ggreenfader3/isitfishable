@@ -542,5 +542,13 @@
     "site": "06120500",
     "region": "Central Montana",
     "guideTown": null
+  },
+  {
+    "slug": "tongue-river",
+    "river": "Tongue River",
+    "stretch": "at the state line, near Decker",
+    "site": "06306300",
+    "region": "Eastern Montana",
+    "guideTown": null
   }
 ]
